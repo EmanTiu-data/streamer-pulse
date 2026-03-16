@@ -14,7 +14,7 @@ from textblob import TextBlob
 from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
 
 # === CONFIGURACIÓN ===
-#，你可以输入 YouTube API key aquí o usar --api-key
+# YouTube API key aquí o usar --api-key
 YOUTUBE_API_KEY = os.getenv("YOUTUBE_API_KEY", "")
 
 # APIs de sentiment
